@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#08090a">
+    <meta name="description" content="Nemesis Tribunal — the fictional judicial institution of the Nemesis Order. Justice, accountability and order through due process.">
+    <title>Nemesis Tribunal — Nemesis Order</title>
+    <link rel="icon" href="assets/emblem.png" type="image/png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="site.js" defer></script>
+  </head>
+  <body class="tribunal-page" id="top">
+    <div class="page-loader" aria-hidden="true"><img src="assets/emblem.png" alt=""><span>ESTABLISHING SECURE CHANNEL</span></div>
+    <header class="site-header">
+      <a class="brand" href="index.html#home" aria-label="Nemesis Order home"><img src="assets/emblem.png" alt=""><span>NEMESIS <b>ORDER</b></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><i></i><i></i></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html#home">HOME</a><a class="nav-link" href="index.html#order">THE ORDER</a><a class="nav-link" href="index.html#leadership">LEADERSHIP</a><a class="nav-link" href="index.html#hierarchy">HIERARCHY</a><a class="nav-link active" href="tribunal.html">NEMESIS TRIBUNAL</a><a class="nav-link" href="index.html#archives">ARCHIVES</a>
+      </nav>
+      <span class="header-index">INSTITUTION / IV</span>
+    </header>
+    <main>
+      <section class="tribunal-hero">
+        <div class="tribunal-hero-image"></div><div class="hero-grid"></div>
+        <div class="tribunal-hero-content"><div class="eyebrow"><span class="eyebrow-line"></span>THE JUDICIAL INSTITUTION<span class="eyebrow-line"></span></div><img class="tribunal-emblem" src="assets/emblem.png" alt=""><p class="overline">NEMESIS ORDER / INSTITUTION IV</p><h1>NEMESIS<br><em>TRIBUNAL</em></h1><p class="tribunal-motto">JUSTICE. ACCOUNTABILITY. ORDER.</p><p class="hero-copy">A forum for impartial review, responsible judgment<br>and the preservation of institutional trust.</p></div>
+        <a class="scroll-cue" href="#courtroom"><span>ENTER THE PROCEEDINGS</span><i></i></a>
+      </section>
+      <section class="courtroom-section section-pad" id="courtroom">
+        <div class="section-kicker"><span>01</span> THE COURTROOM</div>
+        <div class="courtroom-layout reveal"><div><p class="overline">A PROCESS BUILT ON PRINCIPLE</p><h2>ACCOUNTABILITY<br>WITHOUT <em>ARBITRARY POWER.</em></h2></div><div class="courtroom-text"><p class="lead">The Tribunal is the judicial institution of the Nemesis Order.</p><p>It reviews reported conduct, investigates alleged violations of the Order’s code and issues institutional judgments. Its scope is limited to the fictional community and its own rules—not real-world law enforcement or action.</p><p>Every proceeding requires evidence review, impartial consideration and a meaningful opportunity for the subject to respond. No finding is presumed before review.</p></div></div>
+        <div class="due-process"><div><span>01</span><b>NOTICE</b><p>Clear notice of the concern and relevant code.</p></div><div><span>02</span><b>REVIEW</b><p>Evidence assessed impartially and in context.</p></div><div><span>03</span><b>RESPONSE</b><p>A fair opportunity to provide a response.</p></div><div><span>04</span><b>DETERMINATION</b><p>Reasoned findings and a proportionate decision.</p></div></div>
+      </section>
+      <section class="scope-section section-pad">
+        <div class="section-kicker light-kicker"><span>02</span> JURISDICTION &amp; CODE</div>
+        <div class="scope-heading reveal"><p class="overline">COMMUNITY STANDARDS</p><h2>THE <em>CODE</em></h2><p>These principles govern participation within the fictional Nemesis Order community.</p></div>
+        <div class="code-grid">
+          <div class="code-item reveal"><span>01</span><h3>DIGNITY</h3><p>Racism, hate speech and discrimination have no place within the Order.</p></div>
+          <div class="code-item reveal"><span>02</span><h3>RESPECT</h3><p>Harassment, intimidation and targeted abuse are prohibited.</p></div>
+          <div class="code-item reveal"><span>03</span><h3>ACCOUNTABILITY</h3><p>Abuse of authority and deliberate disruption undermine institutional trust.</p></div>
+          <div class="code-item reveal"><span>04</span><h3>INTEGRITY</h3><p>Members must respect the Order’s established rules and fair proceedings.</p></div>
+        </div>
+      </section>
+      <section class="cases-section section-pad" id="cases">
+        <div class="section-kicker"><span>03</span> CASES &amp; PROCEEDINGS</div>
+        <div class="section-heading-row reveal"><div><p class="overline">PUBLIC CASE REGISTER</p><h2>MATTERS BEFORE<br>THE <em>TRIBUNAL</em></h2></div><p>All entries below are fictional examples.<br>No real individuals or events are represented.</p></div>
+        <div class="case-toolbar"><label class="case-filter-label" for="case-filter">FILTER BY STATUS</label><select id="case-filter"><option value="ALL">ALL PROCEEDINGS</option><option>UNDER INVESTIGATION</option><option>UNDER REVIEW</option><option>HEARING SCHEDULED</option><option>VERDICT ISSUED</option><option>CLOSED</option></select><span class="case-count" id="case-count"></span></div>
+        <div class="case-list" id="case-list" aria-live="polite">
+          <button class="case-row" type="button" data-status="UNDER INVESTIGATION" data-id="NT-001" data-subject="Conduct matter — fictional" data-violation="Alleged deliberate disruption of an Order assembly" data-evidence="The fictional case file contains a submitted incident summary. Evidence review is ongoing; no finding has been made." data-decision="No determination. The subject will be given notice and an opportunity to respond before any decision." data-date="Cycle 001"><span class="case-id">NT-001</span><span class="case-subject">Conduct matter — fictional</span><span class="status-tag status-investigation">UNDER INVESTIGATION</span><span class="case-open">VIEW FILE ↗</span></button>
+          <button class="case-row" type="button" data-status="UNDER REVIEW" data-id="NT-002" data-subject="Standards review — fictional" data-violation="Alleged breach of community conduct standards" data-evidence="A fictional report and contextual material have been submitted for impartial review." data-decision="Pending review and response. No finding has been made." data-date="Cycle 001"><span class="case-id">NT-002</span><span class="case-subject">Standards review — fictional</span><span class="status-tag status-review">UNDER REVIEW</span><span class="case-open">VIEW FILE ↗</span></button>
+          <button class="case-row" type="button" data-status="HEARING SCHEDULED" data-id="NT-003" data-subject="Authority review — fictional" data-violation="Alleged misuse of a delegated organizational role" data-evidence="A fictional record of decisions and communications is being considered. Only relevant evidence will be used." data-decision="A response hearing is scheduled. No determination has been reached." data-date="Cycle 002"><span class="case-id">NT-003</span><span class="case-subject">Authority review — fictional</span><span class="status-tag status-hearing">HEARING SCHEDULED</span><span class="case-open">VIEW FILE ↗</span></button>
+          <button class="case-row" type="button" data-status="VERDICT ISSUED" data-id="NT-004" data-subject="Community standards matter — fictional" data-violation="Fictional allegation of repeated targeted harassment" data-evidence="For this fictional example, the Tribunal reviewed a report, relevant conversation excerpts and the subject’s response." data-decision="Illustrative verdict: the allegation is substantiated under the fictional community code. A proportionate temporary restriction was issued. This example does not concern a real person." data-date="Cycle 002"><span class="case-id">NT-004</span><span class="case-subject">Community standards matter — fictional</span><span class="status-tag status-verdict">VERDICT ISSUED</span><span class="case-open">VIEW FILE ↗</span></button>
+          <button class="case-row" type="button" data-status="CLOSED" data-id="NT-005" data-subject="Conduct inquiry — fictional" data-violation="Initial concern regarding a fictional procedural breach" data-evidence="The available fictional record and response were reviewed. Insufficient evidence to support a finding." data-decision="Closed without finding. No sanction issued." data-date="Cycle 001"><span class="case-id">NT-005</span><span class="case-subject">Conduct inquiry — fictional</span><span class="status-tag status-closed">CLOSED</span><span class="case-open">VIEW FILE ↗</span></button>
+        </div>
+        <p class="case-empty" id="case-empty" hidden>No proceedings match this status.</p>
+        <div class="tribunal-safeguard"><span class="safeguard-icon">§</span><p><b>PROTECTED PROCESS</b><br>Cases concern fictional community rules only. No doxxing, threats, public targeting or vigilante activity is permitted. Case materials must protect privacy and be handled through the Order’s internal process.</p></div>
+      </section>
+      <section class="verdict-section">
+        <div class="verdict-image"></div><div class="verdict-overlay"></div><div class="verdict-content section-pad reveal"><div class="section-kicker light-kicker"><span>04</span> FORMAL DETERMINATIONS</div><p class="overline">THE TRIBUNAL RECORD</p><h2>VERDICTS<br>ENTERED INTO <em>RECORD.</em></h2><p>Every issued determination identifies the case, subject, relevant violation, evidence summary, decision, date and current status. Findings are reasoned, reviewable and limited to the Order’s own community code.</p><a class="text-link light-link" href="#cases">REVIEW THE PUBLIC REGISTER <span>↗</span></a></div>
+      </section>
+      <div class="case-modal-backdrop" id="case-modal" hidden>
+        <section class="case-modal" role="dialog" aria-modal="true" aria-labelledby="case-modal-title"><button class="modal-close" type="button" aria-label="Close case file">×</button><span class="overline">NEMESIS TRIBUNAL / PUBLIC CASE FILE</span><h2 id="case-modal-title"></h2><div class="verdict-record"><div><span>SUBJECT</span><p data-field="subject"></p></div><div><span>VIOLATION</span><p data-field="violation"></p></div><div><span>EVIDENCE SUMMARY</span><p data-field="evidence"></p></div><div><span>TRIBUNAL DECISION</span><p data-field="decision"></p></div><div class="record-meta"><span>DATE: <b data-field="date"></b></span><span>STATUS: <b data-field="status"></b></span></div></div><p class="modal-disclaimer">FICTIONAL EXAMPLE — NO REAL PERSON OR EVENT IS REPRESENTED.</p></section>
+      </div>
+      <section class="tribunal-cta section-pad"><p class="overline">THE ORDER ENDURES THROUGH TRUST</p><h2>ONE STANDARD.<br><em>APPLIED FAIRLY.</em></h2><a class="button button-outline" href="index.html#archives">RETURN TO THE ARCHIVES <span>↗</span></a></section>
+    </main>
+    <footer class="site-footer"><div class="footer-main"><a class="brand footer-brand" href="index.html#home"><img src="assets/emblem.png" alt=""><span>NEMESIS <b>ORDER</b></span></a><p>ONE ORDER. ONE PURPOSE. ONE FUTURE.</p><div class="footer-links"><a href="index.html#order">THE ORDER</a><a href="index.html#archives">ARCHIVES</a><a href="index.html#home">HEADQUARTERS</a></div></div><div class="footer-bottom"><span>© NEMESIS ORDER / OFFICIAL INSTITUTIONAL PORTAL</span><span>A FICTIONAL ORGANIZATION AND UNIVERSE</span><a href="#top">RETURN TO TOP ↑</a></div></footer>
+  </body>
+</html>
